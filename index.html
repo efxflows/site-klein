@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity OS | Secure Early Access</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Gradients -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">▲</span>
+            <span class="logo-text">Antigravity <span>OS</span></span>
+        </div>
+        <div class="nav-actions">
+            <button id="adminToggleBtn" class="btn btn-secondary">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.1a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                <span>Console</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Main Landing / Capture View -->
+        <section id="captureSection" class="content-section active">
+            <div class="hero-text">
+                <div class="badge">
+                    <span class="badge-dot"></span>
+                    <span>Antigravity Private Beta</span>
+                </div>
+                <h1>The future of serverless orchestration.</h1>
+                <p class="subtitle">Deploy, scale, and monitor complex workflows without touching YAML. Join the exclusive waitlist to secure early access.</p>
+            </div>
+
+            <!-- Form Container -->
+            <div class="card-container">
+                <div class="form-wrapper" id="formWrapper">
+                    <h2 class="form-title">Request Early Access</h2>
+                    <p class="form-subtitle">Enter your details to register for the next developer cohort.</p>
+                    
+                    <form id="leadForm" novalidate>
+                        <!-- Name Field -->
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <div class="input-wrapper">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                                <input type="text" id="fullName" placeholder="Ada Lovelace" required minlength="3">
+                            </div>
+                            <span class="error-msg" id="nameError">Name is required (at least 3 characters)</span>
+                        </div>
+
+                        <!-- Email Field -->
+                        <div class="form-group">
+                            <label for="email">Work Email</label>
+                            <div class="input-wrapper">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                <input type="email" id="email" placeholder="ada@domain.com" required>
+                            </div>
+                            <span class="error-msg" id="emailError">Please enter a valid work email</span>
+                        </div>
+
+                        <!-- Role Field -->
+                        <div class="form-group">
+                            <label for="role">Primary Role</label>
+                            <div class="input-wrapper">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                                <select id="role" required>
+                                    <option value="" disabled selected hidden>Select your role...</option>
+                                    <option value="frontend">Frontend Engineer</option>
+                                    <option value="backend">Backend Engineer</option>
+                                    <option value="devops">DevOps / SRE</option>
+                                    <option value="product">Product Manager</option>
+                                    <option value="founder">Founder / Executive</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <span class="error-msg" id="roleError">Please select your primary role</span>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" id="submitBtn" class="btn btn-primary btn-block">
+                            <span>Request Access</span>
+                            <span class="loader hidden"></span>
+                        </button>
+                    </form>
+                    
+                    <p class="form-footer">By requesting access, you agree to receive beta updates.</p>
+                </div>
+
+                <!-- Success State -->
+                <div class="success-wrapper hidden" id="successWrapper">
+                    <div class="success-icon-container">
+                        <div class="success-icon-bg"></div>
+                        <svg class="success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                    </div>
+                    <h2 class="form-title">You're on the list!</h2>
+                    <p class="success-subtitle">Thank you, <span id="successName">Ada</span>. We've reserved a spot for <strong id="successEmail">ada@domain.com</strong> in the next release wave.</p>
+                    
+                    <div class="info-card">
+                        <span class="info-card-title">Estimated Wait Time</span>
+                        <span class="info-card-value">2 - 3 Days</span>
+                        <p class="info-card-desc">We will send your login credentials and setup guide via email.</p>
+                    </div>
+
+                    <button id="resetFormBtn" class="btn btn-secondary btn-block">Submit Another Response</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Leads Dashboard Section -->
+        <section id="adminSection" class="content-section">
+            <div class="dashboard-header">
+                <div>
+                    <h2>Lead Console</h2>
+                    <p class="subtitle">Review and manage registered developer accounts.</p>
+                </div>
+                <div class="dashboard-actions">
+                    <button id="exportCsvBtn" class="btn btn-secondary">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        <span>Export CSV</span>
+                    </button>
+                    <button id="backToCaptureBtn" class="btn btn-primary">
+                        <span>Go to Landing Page</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dashboard Analytics -->
+            <div class="analytics-row">
+                <div class="stat-card">
+                    <span class="stat-label">Total Leads</span>
+                    <span class="stat-value" id="statTotal">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Engineering Leads</span>
+                    <span class="stat-value" id="statDevs">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Founders & PMs</span>
+                    <span class="stat-value" id="statFounders">0</span>
+                </div>
+            </div>
+
+            <!-- Leads Table Card -->
+            <div class="card-container table-card">
+                <div class="table-header">
+                    <div class="search-wrapper">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        <input type="text" id="searchLeads" placeholder="Search leads by name or email...">
+                    </div>
+                    <button id="clearLeadsBtn" class="btn btn-danger">Clear All</button>
+                </div>
+                <div class="table-responsive">
+                    <table class="leads-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Registered At</th>
+                                <th class="text-right">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="leadsTableBody">
+                            <!-- Populated by JavaScript -->
+                        </tbody>
+                    </table>
+                    <div id="noLeadsMessage" class="no-leads hidden">
+                        <svg class="no-leads-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                        <p>No leads registered yet.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Antigravity Technologies Inc. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
